@@ -414,6 +414,11 @@
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#EmotionExpression"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Als gutmütig, sympathisch, mitfühlend, warm und flexibel wahrgenommen werden („Persönlichkeitsmerkmal“)</rdfs:comment>
+        <rdfs:comment>Perceived as good-natured, likeable, compassionate, warm, and flexible (&quot;personality trait&quot;)</rdfs:comment>
+        <rdfs:label xml:lang="de">Geselligkeit</rdfs:label>
+        <rdfs:label xml:lang="de">Verträglichkeit</rdfs:label>
+        <rdfs:label>Agreeableness</rdfs:label>
     </Class>
     
 
@@ -578,6 +583,10 @@
                 <onClass rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#InteractionModality"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Die Fertigkeit, anhand geteilter Konventionen zu kommunizieren</rdfs:comment>
+        <rdfs:comment>The capability of communicating using shared conventions</rdfs:comment>
+        <rdfs:label xml:lang="de">Kommunikationsfertigkeiten</rdfs:label>
+        <rdfs:label>Communication Capability</rdfs:label>
     </Class>
     
 
@@ -645,6 +654,10 @@
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#SocialAwareness"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Konfliktmanagement</rdfs:label>
+        <rdfs:label xml:lang="de">Verhaltensweisen, die kooperativ und/oder durchsetzungsfähig sind</rdfs:label>
+        <rdfs:label>Behaviors that are cooperative and/or assertive</rdfs:label>
+        <rdfs:label>Conflict Management</rdfs:label>
     </Class>
     
 
@@ -880,6 +893,10 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#SocialComprehension"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Verhaltensweisen, die das Verhalten/Einstellungen anderer durch Incentivierung verändern</rdfs:comment>
+        <rdfs:comment>Behaviors that change the behavior/attitudes of others through incentivization</rdfs:comment>
+        <rdfs:label xml:lang="de">Austauschtaktiken</rdfs:label>
+        <rdfs:label>Exchange Tactics</rdfs:label>
     </Class>
     
 
@@ -1149,6 +1166,10 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#CommunicationCapability"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Verhaltensweisen, mit denen beabsichtigt wird, bei Beobachtenden einen bestimmten Eindruck zu erzeugen</rdfs:comment>
+        <rdfs:comment>Behaviors intended to create a certain impression on observers</rdfs:comment>
+        <rdfs:label xml:lang="de">Eindrucksmanagement</rdfs:label>
+        <rdfs:label>Impression Management</rdfs:label>
     </Class>
     
 
@@ -1447,6 +1468,10 @@ These classes are essentially a subset of a top layer in a taxonomy tree on soci
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#SocialComprehension"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment>The capability to align the needs or goals of multiple parties</rdfs:comment>
+        <rdfs:label xml:lang="de">Die Fähigkeit, Bedürfnisse oder Ziele mehrerer Parteien in Einklang zu bringen</rdfs:label>
+        <rdfs:label xml:lang="de">Verhandlungsfähigkeit</rdfs:label>
+        <rdfs:label>Negotiation Capability</rdfs:label>
     </Class>
     
 
@@ -1597,6 +1622,10 @@ These classes are essentially a subset of a top layer in a taxonomy tree on soci
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#CommunicationCapability"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Kommunikationsverhalten, das auf die Veränderung der Sichtweise anderer abzielt</rdfs:comment>
+        <rdfs:comment>Communication behavior aimed at changing the perspective of others</rdfs:comment>
+        <rdfs:label xml:lang="de">Überzeugende Botschaften</rdfs:label>
+        <rdfs:label>Persuasive Messaging</rdfs:label>
     </Class>
     
 
@@ -2613,7 +2642,9 @@ E.g.: A robot can have the capability to move objects, described by a skill &quo
             </Restriction>
         </rdfs:subClassOf>
         <rdfs:comment>The knowledge of how to change one&apos;s self-presentation based on social context factors</rdfs:comment>
+        <rdfs:comment xml:lang="de">Wissen, wie man die Selbstdarstellung an den sozialen Kontext anpasst</rdfs:comment>
         <rdfs:label>Social Awareness</rdfs:label>
+        <rdfs:label xml:lang="de">Soziales Bewusstsein</rdfs:label>
     </Class>
     
 
@@ -2648,6 +2679,10 @@ E.g.: A robot can have the capability to move objects, described by a skill &quo
                 <someValuesFrom rdf:resource="https://www.forsocialrobots.de/ontologies/sobots.owl#KnowledgeCapability"/>
             </Restriction>
         </rdfs:subClassOf>
+        <rdfs:comment xml:lang="de">Die Fähigkeit, menschliche Wünsche, Gefühle, und Absichten wahrzunehmen und zu verstehen</rdfs:comment>
+        <rdfs:comment>The capability to perceive and understand human desires, feelings, and intentions</rdfs:comment>
+        <rdfs:label xml:lang="de">Soziales Verständnis</rdfs:label>
+        <rdfs:label>Social Comprehension</rdfs:label>
     </Class>
     
 
