@@ -48,6 +48,9 @@
         <Class IRI="#AgentProactivity"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#Agreeableness"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#Android"/>
     </Declaration>
     <Declaration>
@@ -63,22 +66,22 @@
         <Class IRI="#Art"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#ArtificalEmotionExpression"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#ArtificalEmotionSimulation"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#ArtisticCoCreation"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#AuditiveHint"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutonomousNavigation"/>
     </Declaration>
     <Declaration>
         <Class IRI="#AutonomyLevel"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Belief"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BeliefBaseInterface"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BodyMovement"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Children"/>
@@ -93,22 +96,22 @@
         <Class IRI="#CognitiveTaskContext"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#CollaborativeAssistance"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#CollaborativeDivisionOfLabor"/>
-    </Declaration>
-    <Declaration>
         <Class IRI="#CommunicationCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommunicationPerception"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CommunicationProduction"/>
     </Declaration>
     <Declaration>
         <Class IRI="#CommunicationProperty"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#CompliantActuation"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#ConcreteSocialCapability"/>
+        <Class IRI="#ConflictManagement"/>
     </Declaration>
     <Declaration>
         <Class IRI="#ContinousTimeWindow"/>
@@ -144,6 +147,9 @@
         <Class IRI="#Education"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#EmotionExpression"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#EmotionalAdaptability"/>
     </Declaration>
     <Declaration>
@@ -151,6 +157,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#Entertainment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ExchangeTactics"/>
     </Declaration>
     <Declaration>
         <Class IRI="#ExpertiseGroup"/>
@@ -162,7 +171,19 @@
         <Class IRI="#Experts"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#ExtraverbalCapability"/>
+        <Class IRI="#ExtraverbalCommunication"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EyeMovement"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EyeTracking"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FaceRecognition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FacialExpression"/>
     </Declaration>
     <Declaration>
         <Class IRI="#FixedPatterns"/>
@@ -183,6 +204,15 @@
         <Class IRI="#FullyStatic"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#Gesture"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GestureRecognition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#HeadMovement"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#HighlyAdaptive"/>
     </Declaration>
     <Declaration>
@@ -190,9 +220,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#HumanEmotionRecognition"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#HumanIntentionRecognition"/>
     </Declaration>
     <Declaration>
         <Class IRI="#HumanLikeness"/>
@@ -208,6 +235,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#Humanoid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ImpressionManagementTactics"/>
     </Declaration>
     <Declaration>
         <Class IRI="#IndustrialRobot"/>
@@ -228,6 +258,9 @@
         <Class IRI="#InteractionDuration"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#InteractionModality"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#InteractionPartner"/>
     </Declaration>
     <Declaration>
@@ -243,7 +276,16 @@
         <Class IRI="#Intracorporeal"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#KnowledgeCapability"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#Laymen"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LearningCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Lights"/>
     </Declaration>
     <Declaration>
         <Class IRI="#LongDuration"/>
@@ -282,13 +324,22 @@
         <Class IRI="#NaturalRobot"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#NegotiationCapability"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#NoResemblance"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#NonverbalCapability"/>
+        <Class IRI="#NonverbalCommunication"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Notify"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#OZTeleoperation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ObjectRecognition"/>
     </Declaration>
     <Declaration>
         <Class IRI="#OccasionalInteraction"/>
@@ -300,16 +351,16 @@
         <Class IRI="#OccurentDesire"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#ParaverbalCapability"/>
+        <Class IRI="#ParaverbalCommunication"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Passing"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#PersonRecognition"/>
+        <Class IRI="#PersonalProxemicZone"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#PersonalProxemicZone"/>
+        <Class IRI="#PersuasiveMessaging"/>
     </Declaration>
     <Declaration>
         <Class IRI="#PhysicalCloseness"/>
@@ -319,6 +370,12 @@
     </Declaration>
     <Declaration>
         <Class IRI="#PlanAdaptation"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PoseTracking"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PreProgrammedBehaviors"/>
     </Declaration>
     <Declaration>
         <Class IRI="#PredefinedAdaptations"/>
@@ -337,6 +394,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#ProfessionalServiceRobot"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Projection"/>
     </Declaration>
     <Declaration>
         <Class IRI="#ProxemicZone"/>
@@ -358,9 +418,6 @@
     </Declaration>
     <Declaration>
         <Class IRI="#ReceiveBodySpeech"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#ReceiveCapabilitiy"/>
     </Declaration>
     <Declaration>
         <Class IRI="#ReceiveChronemicCue"/>
@@ -429,13 +486,13 @@
         <Class IRI="#Science"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#Screen"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#Seconds"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SendBodySpeech"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#SendCapability"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SendChronemicCue"/>
@@ -510,25 +567,25 @@
         <Class IRI="#Skill"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#SmellDiscernment"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#SocialAction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SocialAwareness"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SocialCapability"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#SocialCognitiveAdmittanceControl"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#SocialCognitiveCommunication"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#SocialCognitiveMovement"/>
-    </Declaration>
-    <Declaration>
-        <Class IRI="#SocialCognitivePositioning"/>
+        <Class IRI="#SocialComprehension"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SocialContext"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SocialCuesGeneration"/>
     </Declaration>
     <Declaration>
         <Class IRI="#SocialDistance"/>
@@ -555,6 +612,9 @@
         <Class IRI="#SocialRobotContext"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#SocialRobotFeature"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#SocialRobotProperty"/>
     </Declaration>
     <Declaration>
@@ -573,6 +633,24 @@
         <Class IRI="#SocioCulturalAdaptability"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#SoftwareCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sound"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SoundCuesGeneration"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpeechLocalization"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpeechRecognition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SpeechSynthesis"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#Stationary"/>
     </Declaration>
     <Declaration>
@@ -580,6 +658,9 @@
     </Declaration>
     <Declaration>
         <Class IRI="#SwimmingCapability"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Tactile"/>
     </Declaration>
     <Declaration>
         <Class IRI="#TargetGroup"/>
@@ -591,6 +672,9 @@
         <Class IRI="#TechnicalSystem"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#Teleoperation"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#TimeDuration"/>
     </Declaration>
     <Declaration>
@@ -600,13 +684,16 @@
         <Class IRI="#Touching"/>
     </Declaration>
     <Declaration>
+        <Class IRI="#Touchscreen"/>
+    </Declaration>
+    <Declaration>
         <Class IRI="#TransportTaskContext"/>
     </Declaration>
     <Declaration>
         <Class IRI="#Trigger"/>
     </Declaration>
     <Declaration>
-        <Class IRI="#VerbalCapability"/>
+        <Class IRI="#VerbalCommunication"/>
     </Declaration>
     <Declaration>
         <Class IRI="#VisualHint"/>
@@ -678,6 +765,10 @@
     <EquivalentClasses>
         <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#ExpertiseLevelScale"/>
         <Class IRI="#ExpertiseLevelScale"/>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#ObjectDetection"/>
+        <Class IRI="#ObjectRecognition"/>
     </EquivalentClasses>
     <EquivalentClasses>
         <Class IRI="#Disposition"/>
@@ -976,6 +1067,24 @@
         <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#AgentCapability"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Agreeableness"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agreeableness"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Agreeableness"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#EmotionExpression"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#Android"/>
         <Class IRI="#HumanLikeness"/>
     </SubClassOf>
@@ -1000,20 +1109,16 @@
         <Class IRI="#ApplicationArea"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ArtificalEmotionExpression"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#ArtificalEmotionSimulation"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#ArtisticCoCreation"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#AuditiveHint"/>
         <Class IRI="#Notify"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutonomousNavigation"/>
+        <Class IRI="#MobilityCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AutonomousNavigation"/>
+        <Class IRI="#SocialRobotFeature"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#AutonomyLevel"/>
@@ -1022,6 +1127,14 @@
     <SubClassOf>
         <Class IRI="#Belief"/>
         <Class abbreviatedIRI="DUL:Entity"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BeliefBaseInterface"/>
+        <Class IRI="#KnowledgeCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BodyMovement"/>
+        <Class IRI="#InteractionModality"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Children"/>
@@ -1040,16 +1153,45 @@
         <Class IRI="#TaskContext"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#CollaborativeAssistance"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#CollaborativeDivisionOfLabor"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#CommunicationCapability"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#AgentCapability"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#CommunicationCapability"/>
-        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#AgentCapability"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationCapability"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#SocialAwareness"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationCapability"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <ObjectUnionOf>
+                <Class IRI="#Gesture"/>
+                <Class IRI="#Screen"/>
+                <Class IRI="#SpeechSynthesis"/>
+            </ObjectUnionOf>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationCapability"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requires"/>
+            <Class IRI="#InteractionModality"/>
+        </ObjectMinCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationPerception"/>
+        <Class IRI="#CommunicationCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CommunicationProduction"/>
+        <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#CommunicationProperty"/>
@@ -1063,25 +1205,32 @@
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#CompliantActuation"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ConflictManagement"/>
         <Class IRI="#SocialCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#ConflictManagement"/>
         <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="DUL:hasPart"/>
-            <Class IRI="#ConcreteSocialCapability"/>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ConcreteSocialCapability"/>
-        <Class IRI="#SocialCapability"/>
+        <Class IRI="#ConflictManagement"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#NegotiationCapability"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ConcreteSocialCapability"/>
+        <Class IRI="#ConflictManagement"/>
         <ObjectSomeValuesFrom>
-            <ObjectProperty abbreviatedIRI="DUL:isPartOf"/>
-            <Class IRI="#ComplexSocialCapability"/>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#SocialAwareness"/>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -1164,6 +1313,10 @@
         <Class IRI="#ApplicationArea"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#EmotionExpression"/>
+        <Class IRI="#CommunicationCapability"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#EmotionalAdaptability"/>
         <Class IRI="#AgentAdaptability"/>
     </SubClassOf>
@@ -1174,6 +1327,24 @@
     <SubClassOf>
         <Class IRI="#Entertainment"/>
         <Class IRI="#ApplicationArea"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExchangeTactics"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExchangeTactics"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ExchangeTactics"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#SocialComprehension"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#ExpertiseGroup"/>
@@ -1188,15 +1359,39 @@
         <Class IRI="#ExpertiseGroup"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ExtraverbalCapability"/>
+        <Class IRI="#ExtraverbalCommunication"/>
         <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ExtraverbalCapability"/>
+        <Class IRI="#ExtraverbalCommunication"/>
         <ObjectUnionOf>
-            <Class IRI="#ReceiveCapabilitiy"/>
-            <Class IRI="#SendCapability"/>
+            <Class IRI="#CommunicationPerception"/>
+            <Class IRI="#CommunicationProduction"/>
         </ObjectUnionOf>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EyeMovement"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EyeTracking"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EyeTracking"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FaceRecognition"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FaceRecognition"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FacialExpression"/>
+        <Class IRI="#InteractionModality"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#FixedPatterns"/>
@@ -1223,6 +1418,22 @@
         <Class IRI="#AdaptivityLevel"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Gesture"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GestureRecognition"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GestureRecognition"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#HeadMovement"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#HighlyAdaptive"/>
         <Class IRI="#AdaptivityLevel"/>
     </SubClassOf>
@@ -1232,11 +1443,11 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#HumanEmotionRecognition"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#HumanIntentionRecognition"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#HumanEmotionRecognition"/>
+        <Class IRI="#SocialRobotFeature"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#HumanLikeness"/>
@@ -1261,6 +1472,17 @@
     <SubClassOf>
         <Class IRI="#Humanoid"/>
         <Class IRI="#HumanLikeness"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ImpressionManagementTactics"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ImpressionManagementTactics"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#IndustrialRobot"/>
@@ -1327,6 +1549,10 @@
         <Class IRI="#TimeDuration"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#InteractionModality"/>
+        <Class IRI="#CommunicationCapability"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#InteractionPartner"/>
         <Class IRI="#SocialContext"/>
     </SubClassOf>
@@ -1359,8 +1585,20 @@
         <Class IRI="#PhysicalCloseness"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#KnowledgeCapability"/>
+        <Class IRI="#SoftwareCapability"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#Laymen"/>
         <Class IRI="#ExpertiseGroup"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LearningCapability"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Lights"/>
+        <Class IRI="#InteractionModality"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#LongDuration"/>
@@ -1411,6 +1649,24 @@
         <Class abbreviatedIRI="DUL:PhysicalAgent"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#NegotiationCapability"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NegotiationCapability"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#NegotiationCapability"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#SocialComprehension"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#NoResemblance"/>
         <Class IRI="#AnimalLikeness"/>
     </SubClassOf>
@@ -1419,19 +1675,31 @@
         <Class IRI="#HumanLikeness"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#NonverbalCapability"/>
+        <Class IRI="#NonverbalCommunication"/>
         <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#NonverbalCapability"/>
+        <Class IRI="#NonverbalCommunication"/>
         <ObjectUnionOf>
-            <Class IRI="#ReceiveCapabilitiy"/>
-            <Class IRI="#SendCapability"/>
+            <Class IRI="#CommunicationPerception"/>
+            <Class IRI="#CommunicationProduction"/>
         </ObjectUnionOf>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Notify"/>
         <Class IRI="#SendExtraverbal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#OZTeleoperation"/>
+        <Class IRI="#Teleoperation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ObjectRecognition"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ObjectRecognition"/>
+        <Class IRI="#SocialRobotFeature"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#OccasionalInteraction"/>
@@ -1461,14 +1729,14 @@
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ParaverbalCapability"/>
+        <Class IRI="#ParaverbalCommunication"/>
         <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#ParaverbalCapability"/>
+        <Class IRI="#ParaverbalCommunication"/>
         <ObjectUnionOf>
-            <Class IRI="#ReceiveCapabilitiy"/>
-            <Class IRI="#SendCapability"/>
+            <Class IRI="#CommunicationPerception"/>
+            <Class IRI="#CommunicationProduction"/>
         </ObjectUnionOf>
     </SubClassOf>
     <SubClassOf>
@@ -1476,12 +1744,19 @@
         <Class IRI="#PhysicalCloseness"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#PersonRecognition"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
         <Class IRI="#PersonalProxemicZone"/>
         <Class IRI="#ProxemicZone"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PersuasiveMessaging"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PersuasiveMessaging"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#CommunicationCapability"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#PhysicalCloseness"/>
@@ -1628,6 +1903,18 @@
         </ObjectAllValuesFrom>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#PoseTracking"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PoseTracking"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PreProgrammedBehaviors"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#PredefinedAdaptations"/>
         <Class IRI="#AdaptivityLevel"/>
     </SubClassOf>
@@ -1650,6 +1937,10 @@
     <SubClassOf>
         <Class IRI="#ProfessionalServiceRobot"/>
         <Class IRI="#ServiceRobot"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Projection"/>
+        <Class IRI="#InteractionModality"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#ProxemicZone"/>
@@ -1678,10 +1969,6 @@
     <SubClassOf>
         <Class IRI="#ReceiveBodySpeech"/>
         <Class IRI="#ReceiveNonverbal"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#ReceiveCapabilitiy"/>
-        <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#ReceiveChronemicCue"/>
@@ -1772,16 +2059,16 @@
         <Class IRI="#ApplicationArea"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Screen"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#Seconds"/>
         <Class IRI="#ShortTerm"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#SendBodySpeech"/>
         <Class IRI="#SendNonverbal"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#SendCapability"/>
-        <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#SendChronemicCue"/>
@@ -1901,6 +2188,14 @@
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#SmellDiscernment"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SmellDiscernment"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#SocialAction"/>
         <Class abbreviatedIRI="DUL:Action"/>
     </SubClassOf>
@@ -1909,6 +2204,38 @@
         <ObjectSomeValuesFrom>
             <ObjectProperty abbreviatedIRI="DUL:isDescribedBy"/>
             <Class IRI="#SocialTask"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialAwareness"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialAwareness"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <ObjectIntersectionOf>
+                <Class IRI="#EyeTracking"/>
+                <Class IRI="#FaceRecognition"/>
+                <Class IRI="#GestureRecognition"/>
+                <Class IRI="#HumanEmotionRecognition"/>
+                <Class IRI="#ObjectRecognition"/>
+                <Class IRI="#PoseTracking"/>
+                <Class IRI="#SpeechRecognition"/>
+            </ObjectIntersectionOf>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialAwareness"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <ObjectIntersectionOf>
+                <Class IRI="#KnowledgeCapability"/>
+                <ObjectUnionOf>
+                    <Class IRI="#EyeTracking"/>
+                    <Class IRI="#FaceRecognition"/>
+                </ObjectUnionOf>
+            </ObjectIntersectionOf>
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
@@ -1923,24 +2250,30 @@
         </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#SocialCognitiveAdmittanceControl"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#SocialComprehension"/>
+        <Class IRI="#SocialCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#SocialCognitiveCommunication"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#SocialComprehension"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#SocialCognitiveMovement"/>
-        <Class IRI="#ComplexSocialCapability"/>
-    </SubClassOf>
-    <SubClassOf>
-        <Class IRI="#SocialCognitivePositioning"/>
-        <Class IRI="#ComplexSocialCapability"/>
+        <Class IRI="#SocialComprehension"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#requiresCapability"/>
+            <Class IRI="#KnowledgeCapability"/>
+        </ObjectSomeValuesFrom>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#SocialContext"/>
         <Class abbreviatedIRI="DUL:Situation"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialCuesGeneration"/>
+        <Class IRI="#SocialRobotFeature"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#SocialDistance"/>
@@ -2032,6 +2365,14 @@
         <Class abbreviatedIRI="DUL:Situation"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#SocialRobotFeature"/>
+        <Class IRI="#SocialCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SocialRobotFeature"/>
+        <Class IRI="#SoftwareCapability"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#SocialRobotProperty"/>
         <Class IRI="#RobotProperty"/>
     </SubClassOf>
@@ -2067,6 +2408,34 @@
         <Class IRI="#AgentAdaptability"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#SoftwareCapability"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#AgentCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Sound"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SoundCuesGeneration"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpeechLocalization"/>
+        <Class IRI="http://pst.istc.cnr.it/ontologies/2019/01/soho#SensingCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpeechLocalization"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpeechRecognition"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SpeechSynthesis"/>
+        <Class IRI="#InteractionModality"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#Stationary"/>
         <Class IRI="#MobilityLevel"/>
     </SubClassOf>
@@ -2077,6 +2446,10 @@
     <SubClassOf>
         <Class IRI="#SwimmingCapability"/>
         <Class IRI="#MobilityCapability"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Tactile"/>
+        <Class IRI="#InteractionModality"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#TargetGroup"/>
@@ -2091,6 +2464,10 @@
         <Class IRI="#InteractionPartner"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Teleoperation"/>
+        <Class IRI="#SocialRobotFeature"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#TimeDuration"/>
         <Class abbreviatedIRI="DUL:TimeInterval"/>
     </SubClassOf>
@@ -2103,6 +2480,10 @@
         <Class IRI="#PhysicalCloseness"/>
     </SubClassOf>
     <SubClassOf>
+        <Class IRI="#Touchscreen"/>
+        <Class IRI="#Screen"/>
+    </SubClassOf>
+    <SubClassOf>
         <Class IRI="#TransportTaskContext"/>
         <Class IRI="#TaskContext"/>
     </SubClassOf>
@@ -2111,14 +2492,14 @@
         <Class abbreviatedIRI="DUL:Entity"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#VerbalCapability"/>
+        <Class IRI="#VerbalCommunication"/>
         <Class IRI="#CommunicationCapability"/>
     </SubClassOf>
     <SubClassOf>
-        <Class IRI="#VerbalCapability"/>
+        <Class IRI="#VerbalCommunication"/>
         <ObjectUnionOf>
-            <Class IRI="#ReceiveCapabilitiy"/>
-            <Class IRI="#SendCapability"/>
+            <Class IRI="#CommunicationPerception"/>
+            <Class IRI="#CommunicationProduction"/>
         </ObjectUnionOf>
     </SubClassOf>
     <SubClassOf>
@@ -2146,12 +2527,40 @@
         <Class IRI="#AnimalLikeness"/>
     </SubClassOf>
     <DisjointClasses>
-        <Class IRI="#ComplexSocialCapability"/>
-        <Class IRI="#ConcreteSocialCapability"/>
+        <Class IRI="#CommunicationPerception"/>
+        <Class IRI="#CommunicationProduction"/>
     </DisjointClasses>
     <DisjointClasses>
-        <Class IRI="#ReceiveCapabilitiy"/>
-        <Class IRI="#SendCapability"/>
+        <Class IRI="#ExtraverbalCommunication"/>
+        <ObjectUnionOf>
+            <Class IRI="#NonverbalCommunication"/>
+            <Class IRI="#ParaverbalCommunication"/>
+            <Class IRI="#VerbalCommunication"/>
+        </ObjectUnionOf>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#NonverbalCommunication"/>
+        <ObjectUnionOf>
+            <Class IRI="#ExtraverbalCommunication"/>
+            <Class IRI="#ParaverbalCommunication"/>
+            <Class IRI="#VerbalCommunication"/>
+        </ObjectUnionOf>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ParaverbalCommunication"/>
+        <ObjectUnionOf>
+            <Class IRI="#ExtraverbalCommunication"/>
+            <Class IRI="#NonverbalCommunication"/>
+            <Class IRI="#VerbalCommunication"/>
+        </ObjectUnionOf>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#VerbalCommunication"/>
+        <ObjectUnionOf>
+            <Class IRI="#ExtraverbalCommunication"/>
+            <Class IRI="#NonverbalCommunication"/>
+            <Class IRI="#ParaverbalCommunication"/>
+        </ObjectUnionOf>
     </DisjointClasses>
     <SubObjectPropertyOf>
         <ObjectProperty IRI="#hasPostconditionEvent"/>
@@ -2665,25 +3074,108 @@
     </DLSafeRule>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#ComplexSocialCapability</IRI>
-        <Literal>A complex social capability discovered in the literature review on imprecise fuzzy techniques in social robotics conducted by the Chair of Digital Manufacturing at the University of Augsburg (https://github.com/Neroware/CPSL2026-Reproduce-SLR). 
-These classes are essentially a subset of a top layer in a taxonomy tree on social robot capability.</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#ComplexSocialCapability</IRI>
-        <Literal>Complex Social Capability</Literal>
+        <IRI>#Agreeableness</IRI>
+        <Literal xml:lang="de">Als gutmütig, sympathisch, mitfühlend, warm und flexibel wahrgenommen werden („Persönlichkeitsmerkmal“)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
-        <IRI>#ConcreteSocialCapability</IRI>
-        <Literal>A concrete social capability is part of some form of complex social capability and represents a certain aspect of said capability. 
-E.g.: A robot&apos;s capability to adjust the speaking style depending on the role of the person it communicates with is a concrete social capability and a part of the complex social capability of Social-Cognitive Communication.</Literal>
+        <IRI>#Agreeableness</IRI>
+        <Literal>Perceived as good-natured, likeable, compassionate, warm, and flexible (&quot;personality trait&quot;)</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#ConcreteSocialCapability</IRI>
-        <Literal>Concrete Social Capability</Literal>
+        <IRI>#Agreeableness</IRI>
+        <Literal xml:lang="de">Geselligkeit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Agreeableness</IRI>
+        <Literal xml:lang="de">Verträglichkeit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Agreeableness</IRI>
+        <Literal>Agreeableness</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AutonomousNavigation</IRI>
+        <Literal>Navigate in space, avoiding collision with objects and humans, possibly accounting for proxemics.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AutonomousNavigation</IRI>
+        <Literal>Autonomous Navigation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BeliefBaseInterface</IRI>
+        <Literal>The capability of storing beliefs and providing an interface to add, update and remove them.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BeliefBaseInterface</IRI>
+        <Literal>Belief Base Interface</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BodyMovement</IRI>
+        <Literal>The robot uses actuators to assist in communication (ex: move arm for on-spot mobile robots, or move in space for mobile robots).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BodyMovement</IRI>
+        <Literal>Body movement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CommunicationCapability</IRI>
+        <Literal xml:lang="de">Die Fertigkeit, anhand geteilter Konventionen zu kommunizieren</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CommunicationCapability</IRI>
+        <Literal>The capability of communicating using shared conventions</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CommunicationCapability</IRI>
+        <Literal xml:lang="de">Kommunikationsfertigkeiten</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CommunicationCapability</IRI>
+        <Literal>Communication Capability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CompliantActuation</IRI>
+        <Literal>The system responds to external perturbations/forces by deviating from the target position to ensure safe operation.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CompliantActuation</IRI>
+        <Literal>Compliant Actuation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ConflictManagement</IRI>
+        <Literal xml:lang="de">Konfliktmanagement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ConflictManagement</IRI>
+        <Literal xml:lang="de">Verhaltensweisen, die kooperativ und/oder durchsetzungsfähig sind</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ConflictManagement</IRI>
+        <Literal>Behaviors that are cooperative and/or assertive</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ConflictManagement</IRI>
+        <Literal>Conflict Management</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2695,6 +3187,66 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#DevicePrimitive</IRI>
         <Literal>Device Primitive</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ExchangeTactics</IRI>
+        <Literal xml:lang="de">Verhaltensweisen, die das Verhalten/Einstellungen anderer durch Incentivierung verändern</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ExchangeTactics</IRI>
+        <Literal>Behaviors that change the behavior/attitudes of others through incentivization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ExchangeTactics</IRI>
+        <Literal xml:lang="de">Austauschtaktiken</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ExchangeTactics</IRI>
+        <Literal>Exchange Tactics</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EyeMovement</IRI>
+        <Literal>The robot can move its eyes to assist in communication.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EyeMovement</IRI>
+        <Literal>Eye Movement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EyeTracking</IRI>
+        <Literal>The robot re-orientates to follow user gaze.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EyeTracking</IRI>
+        <Literal>Eye Tracking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#FaceRecognition</IRI>
+        <Literal>The robot can follow and locate human faces.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FaceRecognition</IRI>
+        <Literal>Face Recognition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#FacialExpression</IRI>
+        <Literal>The robot can actuate its face in an anthropomorphic way to communicate emotions/information.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#FacialExpression</IRI>
+        <Literal>Facial Expression</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2713,13 +3265,89 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Gesture</IRI>
+        <Literal>The robot generates gestures for the user to view.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Gesture</IRI>
+        <Literal>Gesture</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#GestureRecognition</IRI>
+        <Literal>The robot can understand gestural cues, typically using vision.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GestureRecognition</IRI>
+        <Literal>Gesture Recognition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#HeadMovement</IRI>
+        <Literal>The robot can move its head to assist in communication.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HeadMovement</IRI>
+        <Literal>Head Movement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#HighlyAdaptive</IRI>
         <Literal>Continuously adjusts behavior based on user cues, context, and history</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#HumanEmotionRecognition</IRI>
+        <Literal>The system can identify various anthropomorphic emotions.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HumanEmotionRecognition</IRI>
+        <Literal>Human Emotion Recognition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ImpressionManagementTactics</IRI>
+        <Literal xml:lang="de">Verhaltensweisen, mit denen beabsichtigt wird, bei Beobachtenden einen bestimmten Eindruck zu erzeugen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ImpressionManagementTactics</IRI>
+        <Literal>Behaviors intended to create a certain impression on observers</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ImpressionManagementTactics</IRI>
+        <Literal xml:lang="de">Eindrucksmanagement</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ImpressionManagementTactics</IRI>
+        <Literal>Impression Management</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#InteractionDuration</IRI>
         <Literal>Represents the duration of any interaction as a fixed time interval. Example: The interaction between me and the robot took exactly 5 minutes, until we reached our collaborative goal.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InteractionModality</IRI>
+        <Literal>An abstract communication capability as defined by Mahdi et al.: A survey on the design and evolution of social robots — Past, present and future, 2022 (Table 4).
+These classes are essentially a subset of a top layer in a taxonomy tree on social robot capability.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InteractionModality</IRI>
+        <Literal>These terms outline how the robot can interact with users from the user’s perspective.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#InteractionModality</IRI>
+        <Literal>Interaction Modality</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2730,6 +3358,36 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#InteractionsPerDay</IRI>
         <Literal>The amount of ocurred social interactions per day</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#KnowledgeCapability</IRI>
+        <Literal>Represents the ability to acquire, represent, manage, and use knowledge about its environment, tasks, users, or internal state.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#KnowledgeCapability</IRI>
+        <Literal>Knowledge Capability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#LearningCapability</IRI>
+        <Literal>Uses learning algorithms applied to environmental and user data to adapt the robot’s behavior to offer better interaction over time.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LearningCapability</IRI>
+        <Literal>Learning abilities</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Lights</IRI>
+        <Literal>The robot employs non-screen lights (ex: LEDs).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Lights</IRI>
+        <Literal>Lights</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2750,6 +3408,66 @@ E.g.: A robot&apos;s Pick-and-Place skill has the two device primitives for Open
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#NaturalRobot</IRI>
         <Literal>Natural robot</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#NegotiationCapability</IRI>
+        <Literal>The capability to align the needs or goals of multiple parties</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#NegotiationCapability</IRI>
+        <Literal xml:lang="de">Die Fähigkeit, Bedürfnisse oder Ziele mehrerer Parteien in Einklang zu bringen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#NegotiationCapability</IRI>
+        <Literal xml:lang="de">Verhandlungsfähigkeit</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#NegotiationCapability</IRI>
+        <Literal>Negotiation Capability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#OZTeleoperation</IRI>
+        <Literal>Real-time remote control that appears to be autonomous. Usually used for research purposes.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#OZTeleoperation</IRI>
+        <Literal>Wizard Of Oz Teleoperation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ObjectRecognition</IRI>
+        <Literal>The robot can identify and localize objects.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ObjectRecognition</IRI>
+        <Literal>Object Recognition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PersuasiveMessaging</IRI>
+        <Literal xml:lang="de">Kommunikationsverhalten, das auf die Veränderung der Sichtweise anderer abzielt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PersuasiveMessaging</IRI>
+        <Literal>Communication behavior aimed at changing the perspective of others</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PersuasiveMessaging</IRI>
+        <Literal xml:lang="de">Überzeugende Botschaften</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PersuasiveMessaging</IRI>
+        <Literal>Persuasive Messaging</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2782,13 +3500,53 @@ Regarding the nature of the change made in the plan, we can find adaptations in 
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PoseTracking</IRI>
+        <Literal>The robot can locate and keep track of user joints.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PoseTracking</IRI>
+        <Literal>Pose Tracking</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PreProgrammedBehaviors</IRI>
+        <Literal>Features and processes that are pre-programmed in the system such as reacting to certain stimuli in a deterministic manner.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PreProgrammedBehaviors</IRI>
+        <Literal>Pre-programmed Behaviors</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#PredefinedAdaptations</IRI>
         <Literal>Adapts in predefined ways under certain conditions</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Projection</IRI>
+        <Literal>The robot can use light to project on a surface.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Projection</IRI>
+        <Literal>Projection</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#RatioRegion</IRI>
         <Literal>Any ratio as a dimensional space. A ratio could be &quot;2 : 3&quot;, &quot;1 : 1&quot;, &quot;16 : 9&quot; or &quot;4 : 6&quot;. The first and last example are the same value in the dimensional space.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Screen</IRI>
+        <Literal>The robot can display features on a screen.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Screen</IRI>
+        <Literal>Screen</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2808,6 +3566,82 @@ E.g.: A robot can have the capability to move objects, described by a skill &quo
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SmellDiscernment</IRI>
+        <Literal>The robot can identify particular airborne gases and smells.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SmellDiscernment</IRI>
+        <Literal>Smell Discernment</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialAwareness</IRI>
+        <Literal>The knowledge of how to change one&apos;s self-presentation based on social context factors</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialAwareness</IRI>
+        <Literal xml:lang="de">Wissen, wie man die Selbstdarstellung an den sozialen Kontext anpasst</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialAwareness</IRI>
+        <Literal>Social Awareness</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialAwareness</IRI>
+        <Literal xml:lang="de">Soziales Bewusstsein</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialComprehension</IRI>
+        <Literal xml:lang="de">Die Fähigkeit, menschliche Wünsche, Gefühle, und Absichten wahrzunehmen und zu verstehen</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialComprehension</IRI>
+        <Literal>The capability to perceive and understand human desires, feelings, and intentions</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialComprehension</IRI>
+        <Literal xml:lang="de">Soziales Verständnis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialComprehension</IRI>
+        <Literal>Social Comprehension</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialCuesGeneration</IRI>
+        <Literal>The robot can generate sounds that are not part of a human language.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialCuesGeneration</IRI>
+        <Literal>Sound Cues Generation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialRobotFeature</IRI>
+        <Literal>An abstract social capability as defined by Mahdi et al.: A survey on the design and evolution of social robots — Past, present and future, 2022 (Table 4).
+These classes are essentially a subset of a top layer in a taxonomy tree on social robot capability.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SocialRobotFeature</IRI>
+        <Literal>This class describes software features of each system given the feature’s purpose is rooted in social interaction. It is important to note that many robots have more general software capabilities to support their mechatronic systems but have been left out as they are not social in nature; ex: proprioceptive sensing. In a separate column, sensors used to achieve the social interaction capabilities are listed.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SocialRobotFeature</IRI>
+        <Literal>Social Robot Feature</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#SocialSkill</IRI>
         <Literal>A social skill describes some form of social capability.</Literal>
     </AnnotationAssertion>
@@ -2818,8 +3652,83 @@ E.g.: A robot can have the capability to move objects, described by a skill &quo
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SoftwareCapability</IRI>
+        <Literal>Represents the ability of a robot to perform functions that are enabled through software components, algorithms, or computational processes rather than physical hardware. It encompasses capabilities that arise from software modules running on the robot’s computing infrastructure, such as perception, reasoning, planning, communication, and interaction processing.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SoftwareCapability</IRI>
+        <Literal>Software Capability</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Sound</IRI>
+        <Literal>Sound</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SoundCuesGeneration</IRI>
+        <Literal>The robot can generate sounds that are not part of a human language.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SoundCuesGeneration</IRI>
+        <Literal>Sound Cues Generation</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SpeechLocalization</IRI>
+        <Literal>The robot can direct its attention to a location in space where a source of speech is perceived.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SpeechLocalization</IRI>
+        <Literal>Speech Localization</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SpeechRecognition</IRI>
+        <Literal>The robot is able to understand user speech.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SpeechRecognition</IRI>
+        <Literal>Speech Recognition</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SpeechSynthesis</IRI>
+        <Literal>The robot can generate speech.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SpeechSynthesis</IRI>
+        <Literal>Speech Synthesis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#SuperficialAdaptations</IRI>
         <Literal>Rare or superficial adaptation (e.g., simple parameter changes)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Tactile</IRI>
+        <Literal>The robot reacts to user touch on its build, which does not include a touchscreen.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Tactile</IRI>
+        <Literal>Tactile</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Teleoperation</IRI>
+        <Literal>Can be controlled in real-time by a human operator.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Teleoperation</IRI>
+        <Literal>Teleoperation</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -2830,6 +3739,16 @@ E.g.: A robot can have the capability to move objects, described by a skill &quo
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
         <IRI>#TimeFrame</IRI>
         <Literal>A time frame one or multiple events can occur in. Example: During the recent three years this person visited me twice.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Touchscreen</IRI>
+        <Literal>The robot reacts to user input from a touchscreen.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Touchscreen</IRI>
+        <Literal>Touchscreen</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
